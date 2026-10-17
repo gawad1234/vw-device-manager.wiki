@@ -1,0 +1,15 @@
+### Device Manager
+
+- [[Home]]
+- [[Features]]
+- [[Patching]]
+- [[Show Server]]
+- [[Vectorworks sync]]
+- [[Host tools]]
+
+---
+
+- [Download](https://github.com/gawad1234/vw-device-manager/releases/latest)
+- [Quick Start](https://github.com/gawad1234/vw-device-manager/blob/master/docs/QUICK-START.md)
+- [User Guide](https://github.com/gawad1234/vw-device-manager/blob/master/docs/USER-GUIDE.md)
+- [Report an issue](https://github.com/gawad1234/vw-device-manager/issues/new)
