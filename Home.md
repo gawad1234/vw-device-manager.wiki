@@ -67,6 +67,8 @@ The full guides live in the repo and are the source of truth:
 - [User Guide](https://github.com/gawad1234/vw-device-manager/blob/master/docs/USER-GUIDE.md)
 - [Vectorworks sync](https://github.com/gawad1234/vw-device-manager/blob/master/vectorworks-scripts/README.md)
 - [Host tools (VLAN Manager)](https://github.com/gawad1234/vw-device-manager/blob/master/host-tools/README.md)
+- [Privacy Policy](https://github.com/gawad1234/vw-device-manager/blob/master/docs/PRIVACY.md)
+- [Terms of Service](https://github.com/gawad1234/vw-device-manager/blob/master/docs/TERMS.md)
 
 ---
 
