@@ -44,6 +44,7 @@ Everything lives in **projects** — one `.vwdm` file per show (a plain SQLite d
 | **Networking → Configs** | Generate a Hyper-V VLAN trunk — a ready-to-run PowerShell script, or JSON for the standalone **VLAN Manager** host tool. |
 | **Schedule → Crew** | Crew directory, per-show date grid (working/off, call times, phases), day-rate or hourly + OT costs. *(beta)* See **[[Schedule]]**. |
 | **Schedule → Trucking** | Trucks and trips (addresses, dock slots, on-arrival contact, cases on board) + printable **truck load sheets**. *(beta)* See **[[Schedule]]**. |
+| **Cables → Loom labels** | Import a sticker sheet template (Word / PDF), design the sticker, print one for each end of every cable in a loom. See **[[Loom labels]]**. |
 | **Cables** | Cable bundles + individual cables (type, color, length, endpoints, pulled/labeled). Export pull sheets, schedules, and cable labels. |
 | **Patching** | Import a ConnectCAD **circuit report** and track patching **per end** (From ✓ / To ✓) plus **Tested**, for the whole show or per device. |
 | **Orders** | Shop orders with equipment + cables, tracking ordered vs. received, with pull-order and receiving-checklist exports (customizable formats). |
@@ -64,6 +65,7 @@ See **[[Features]]** for the details on each.
 - **[[Projectors]]** — Panasonic projector configs and setup sheets.
 - **[[Software kits]]** — one-click silent installs for show computers.
 - **[[Schedule]]** — crew calendar with costs, trucking and load sheets.
+- **[[Loom labels]]** — cable stickers on manufacturer sticker sheets.
 
 ---
 

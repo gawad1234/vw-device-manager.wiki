@@ -40,6 +40,9 @@ Trucks and trips — addresses, depart/arrive, dock slot, driver, on-arrival con
 ## Cables
 Cable **bundles** (name, color, from/to, length, notes) each holding **cables** (type, pulled/labeled, endpoints). Export **pull sheets**, **cable schedules**, and **cable labels** (card + wrap-flag styles) in PDF/Excel/CSV.
 
+## Cables → Loom labels
+Import a manufacturer sticker template (Word .docx or PDF — OnlineLabels, Avery…), design the sticker in the freeform designer (cable name, this end → other end, type, length, bundle color…), and print one sticker for each end of every cable in the looms you pick — starting on any sticker, with a per-sheet printer nudge and an alignment test page. See **[[Loom labels]]**.
+
 ## Patching
 Import a ConnectCAD **circuit report** and check off patching end-to-end. See **[[Patching]]**.
 

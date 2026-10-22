@@ -9,6 +9,7 @@
 - [[Projectors]]
 - [[Software kits]]
 - [[Schedule]]
+- [[Loom labels]]
 
 ---
 
