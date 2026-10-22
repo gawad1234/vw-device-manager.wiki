@@ -6,7 +6,7 @@ Track the patching of cables on devices by importing a Vectorworks **ConnectCAD 
 
 In Vectorworks/ConnectCAD, export an **All Layers Circuit Report** to CSV. On the **Patching** tab, click **Import circuit report…** and pick the file. Each row becomes a **circuit** — a run from a source device/socket to a destination device/socket, with its signal type, cable number, connector, and rack/U/slot.
 
-**Re-importing** re-syncs from the drawing and **keeps your checkmarks**: it adds new circuits, updates existing ones, and removes circuits that are no longer in the report (the drawing is the source of truth for which circuits exist). Patch status lives only in the app — nothing is written back to Vectorworks.
+**Re-importing** re-syncs from the drawing and **keeps your checkmarks**: it adds new circuits, updates existing ones, and removes circuits that are no longer in the report (the drawing is the source of truth for which circuits exist). If the file you pick has no circuits in it (the wrong file), nothing is removed. Patch status lives only in the app — nothing is written back to Vectorworks.
 
 ## Per-end tracking
 
@@ -21,7 +21,7 @@ Each circuit also has a free-text **note**.
 ## Two views
 
 - **Patching tab** — the whole-show list. Filter by device / rack / signal / status, group by rack, device, or signal, and watch the live totals (fully patched, one-end-only, tested).
-- **Devices tab** — each device shows a **Connections** section: its own circuits, with this-end checkboxes and a badge for whether the far end is done.
+- **Devices tab** — each device's **Connections** tab shows its own circuits, with this-end checkboxes and a badge for whether the far end is done.
 
 ## From a phone
 

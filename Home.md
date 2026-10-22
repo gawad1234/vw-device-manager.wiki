@@ -1,6 +1,6 @@
 # Device Manager
 
-**A desktop control app for AV / broadcast show production.** Track every network device, VLAN, cable and shop order for a Vectorworks ConnectCAD show, patch the whole rig end-to-end from the drawing's circuit report, and serve the show over the local WiFi so the crew can work from their phones.
+**A desktop control app for AV / broadcast show production.** Track every network device, VLAN, cable and shop order for a Vectorworks ConnectCAD show, patch the whole rig end-to-end from the drawing's circuit report, set up projectors and show computers, schedule crew and trucks, and serve the show over the local WiFi so the crew can work from their phones.
 
 > ⚡ Built for the show floor — lighting, video, and audio, on one console.
 
@@ -28,7 +28,7 @@ Updates are automatic from the GitHub releases feed (**Settings → Updates**).
 
 Everything lives in **projects** — one `.vwdm` file per show (a plain SQLite database). Keep each project **beside its `.vwx` drawing with a matching name** (`Gala.vwx` ↔ `Gala.vwdm`) so the Vectorworks sync scripts find it automatically. Use the project menu (top-left) for **New / Open / Recent / Save a Copy As**. Projects travel between your computers over Dropbox.
 
-> Two rules: don't edit the same project on two machines at once, and never run the app and a Vectorworks sync script on the same project at the same time.
+> Don't edit the same project on two machines at once. The app *can* stay open while a Vectorworks sync script runs — it refreshes when the script writes.
 
 ---
 
@@ -36,15 +36,20 @@ Everything lives in **projects** — one `.vwdm` file per show (a plain SQLite d
 
 | Tab | What it's for |
 |---|---|
-| **Devices** | Every device, its ports, IPs, VLANs, MAC, type and location. Switches get management/OOB IPs and VLAN-only ports. Warns on duplicate IPs and IPs outside their subnet. |
+| **Devices** | Every device, its ports, IPs, VLANs, MAC, type and location (Details / Ports / Connections tabs). Switches get management/OOB IPs, VLAN-only ports, LAGs and a generated NETGEAR config. Warns on duplicate IPs and IPs outside their subnet. |
+| **Devices → Projectors** | Panasonic PT-RZ / PT-RQ setup — command list for Multi Monitoring & Control + a setup sheet per projector. *(beta)* See **[[Projectors]]**. |
+| **Devices → Wallpapers** | Branded desktop wallpapers per show computer. |
+| **Devices → Software** | Windows installer library → a USB install kit per computer with a one-click silent `Install.bat`. *(beta)* See **[[Software kits]]**. |
 | **Networking → Subnets** | Your networks/VLANs (name, CIDR, VLAN tag, gateway). |
 | **Networking → Configs** | Generate a Hyper-V VLAN trunk — a ready-to-run PowerShell script, or JSON for the standalone **VLAN Manager** host tool. |
+| **Schedule → Crew** | Crew directory, per-show date grid (working/off, call times, phases), day-rate or hourly + OT costs. *(beta)* See **[[Schedule]]**. |
+| **Schedule → Trucking** | Trucks and trips (addresses, dock slots, on-arrival contact, cases on board) + printable **truck load sheets**. *(beta)* See **[[Schedule]]**. |
 | **Cables** | Cable bundles + individual cables (type, color, length, endpoints, pulled/labeled). Export pull sheets, schedules, and cable labels. |
 | **Patching** | Import a ConnectCAD **circuit report** and track patching **per end** (From ✓ / To ✓) plus **Tested**, for the whole show or per device. |
 | **Orders** | Shop orders with equipment + cables, tracking ordered vs. received, with pull-order and receiving-checklist exports (customizable formats). |
 | **Packing → Labels** | Design reusable case-label templates (freeform canvas, show name + logo) and print two-up on Uline S-19323 sheets. |
 | **Packing → Cases** | A packing manager: list what's in each case and print labels from a template. |
-| **Settings** | Show branding, the shared signal/cable-type library, device categories, updates, and the **Show Server**. |
+| **Settings** | Company + show branding, the shared libraries, auto-add kits, the switch-config template, updates, and the **Show Server**. |
 
 See **[[Features]]** for the details on each.
 
@@ -56,6 +61,9 @@ See **[[Features]]** for the details on each.
 - **[[Show Server]]** — serve the open show over the production WiFi; crew receive gear and patch from their phones (QR codes on equipment).
 - **[[Vectorworks sync]]** — link ConnectCAD devices to the app and push data onto the drawing.
 - **[[Host tools]]** — a standalone Windows **VLAN Manager** GUI for Hyper-V hosts.
+- **[[Projectors]]** — Panasonic projector configs and setup sheets.
+- **[[Software kits]]** — one-click silent installs for show computers.
+- **[[Schedule]]** — crew calendar with costs, trucking and load sheets.
 
 ---
 
@@ -78,5 +86,6 @@ The full guides live in the repo and are the source of truth:
 - **Windows SmartScreen blocks the installer** — **More info → Run anyway** (expected for an unsigned beta).
 - **Changes not showing on my other computer** — let Dropbox finish syncing and make the project folder **available offline**; never open the same project on two machines at once.
 - **An export looks off** — check which **export format** is selected in the Export menu (switch to Default, or edit formats).
+- **An install kit says an installer wasn't found** — build kits on the computer where you added the installers (the library remembers their location on that machine).
 
 More in the [User Guide → Troubleshooting](https://github.com/gawad1234/vw-device-manager/blob/master/docs/USER-GUIDE.md#troubleshooting).

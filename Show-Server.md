@@ -19,7 +19,7 @@ The on/off switch and port are **per-computer** (they say *which machine* is the
 
 - **Receiving** — open an order, enter how many of each item actually arrived and any notes; it writes back to the project and the desktop updates live.
 - **Paperwork** — the IP schedule and device list.
-- **Devices** — a page per device (ports → VLANs, switch mgmt/OOB IPs, notes), each with its own **QR code**.
+- **Devices** — a page per device (ports → VLANs, switch mgmt/OOB IPs, notes), each with its own **QR code**. Switch pages include the generated **switch config** with Copy and Download .cfg.
 - **Patching** — tick off a device's connections as they're wired (see [[Patching]]).
 - **Case labels** — view and print from a browser.
 - **Managers** get a printable **QR sheet** — stick a code on each piece of gear; scanning it opens that device's page.
@@ -29,5 +29,6 @@ The on/off switch and port are **per-computer** (they say *which machine* is the
 - A **blank crew PIN** leaves the site open to anyone on the WiFi.
 - Set a **crew PIN** to lock the site to people you give it to.
 - The **manager PIN** gates the admin / QR-sheet tools.
+- Crew schedules, rates and contact details are **never** served.
 
 It serves whatever project is currently open in the desktop app, and writes made from phones refresh the desktop in real time.

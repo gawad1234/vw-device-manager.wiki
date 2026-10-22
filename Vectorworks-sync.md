@@ -8,9 +8,9 @@ The sync is one-directional: the app is the source of truth for the `vwdm_*` fie
 
 👉 **[vectorworks-scripts/README.md](https://github.com/gawad1234/vw-device-manager/blob/master/vectorworks-scripts/README.md)**
 
-## The golden rule
+## Running alongside the app
 
-> ⚠️ **Never run the app and a sync script at the same time** on the same project. Close one before starting the other, or they can clobber each other's writes.
+The project file is a real database, so the app **can stay open** while a sync script runs — they don't overwrite each other, and the app refreshes when the script writes. Keep a project you're actively working on somewhere Dropbox isn't busy re-syncing.
 
 ## Project naming
 

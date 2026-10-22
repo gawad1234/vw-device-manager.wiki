@@ -6,6 +6,9 @@
 - [[Show Server]]
 - [[Vectorworks sync]]
 - [[Host tools]]
+- [[Projectors]]
+- [[Software kits]]
+- [[Schedule]]
 
 ---
 
