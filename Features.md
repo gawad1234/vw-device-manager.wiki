@@ -63,3 +63,4 @@ A **packing manager**: each case has a name, custom fields, and a contents list.
 - **Switch config generator** — house base template + admin login for switch configs.
 - **Updates** — automatic/manual update checks.
 - **Show Server** — the LAN web server. See **[[Show Server]]**.
+- **Sharing a show** *(beta, view-only)* — other computers running Device Manager join the show open on the host (project menu → *Join a show on the network…*, manager PIN) and see it update live. See **[[Sharing a show]]**.

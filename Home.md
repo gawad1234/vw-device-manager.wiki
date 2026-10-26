@@ -50,7 +50,7 @@ Everything lives in **projects** — one `.vwdm` file per show (a plain SQLite d
 | **Orders** | Shop orders with equipment + cables, tracking ordered vs. received, with pull-order and receiving-checklist exports (customizable formats). |
 | **Packing → Labels** | Design reusable case-label templates (freeform canvas, show name + logo) and print two-up on Uline S-19323 sheets. |
 | **Packing → Cases** | A packing manager: list what's in each case and print labels from a template. |
-| **Settings** | Company + show branding, the shared libraries, auto-add kits, the switch-config template, updates, and the **Show Server**. |
+| **Settings** | Company + show branding, the shared libraries, auto-add kits, the switch-config template, updates, and the **Show Server** — which also lets other computers **join** the show. See **[[Sharing a show]]**. |
 
 See **[[Features]]** for the details on each.
 
@@ -66,6 +66,7 @@ See **[[Features]]** for the details on each.
 - **[[Software kits]]** — one-click silent installs for show computers.
 - **[[Schedule]]** — crew calendar with costs, trucking and load sheets.
 - **[[Loom labels]]** — cable stickers on manufacturer sticker sheets.
+- **[[Sharing a show]]** — other computers join the show open on the host and see it live (beta, view-only).
 
 ---
 

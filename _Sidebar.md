@@ -10,6 +10,7 @@
 - [[Software kits]]
 - [[Schedule]]
 - [[Loom labels]]
+- [[Sharing a show]]
 
 ---
 
