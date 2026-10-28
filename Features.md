@@ -43,6 +43,9 @@ Cable **bundles** (name, color, from/to, length, notes) each holding **cables** 
 ## Cables → Loom labels
 Import a manufacturer sticker template (Word .docx or PDF — OnlineLabels, Avery…), design the sticker in the freeform designer (cable name, this end → other end, type, length, bundle color…), and print one sticker for each end of every cable in the looms you pick — starting on any sticker, with a per-sheet printer nudge and an alignment test page. See **[[Loom labels]]**.
 
+## Lighting
+The lighting rig, Lightwright-style: **Fixtures** (position, unit, type, mode, purpose, channel, universe/address, color, gobos, dimmer, circuit, user fields, notes), **Universes** (a 512-address map per universe, overlaps in red, linked to a DMX node from Devices) and **Fixture types** (modes + footprints, shared by every show). **Live two-way sync with Vectorworks Spotlight** through its Lightwright exchange file. *(beta)* See **[[Lighting]]**.
+
 ## Patching
 Import a ConnectCAD **circuit report** and check off patching end-to-end. See **[[Patching]]**.
 

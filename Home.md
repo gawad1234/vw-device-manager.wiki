@@ -46,6 +46,7 @@ Everything lives in **projects** — one `.vwdm` file per show (a plain SQLite d
 | **Schedule → Trucking** | Trucks and trips (addresses, dock slots, on-arrival contact, cases on board) + printable **truck load sheets**. *(beta)* See **[[Schedule]]**. |
 | **Cables → Loom labels** | Import a sticker sheet template (Word / PDF), design the sticker, print one for each end of every cable in a loom. See **[[Loom labels]]**. |
 | **Cables** | Cable bundles + individual cables (type, color, length, endpoints, pulled/labeled). Export pull sheets, schedules, and cable labels. |
+| **Lighting** | Fixtures, universes and fixture types, Lightwright-style, with **live two-way sync with Vectorworks Spotlight** and patch checks (overlaps, past 512, unlinked universes). *(beta)* See **[[Lighting]]**. |
 | **Patching** | Import a ConnectCAD **circuit report** and track patching **per end** (From ✓ / To ✓) plus **Tested**, for the whole show or per device. |
 | **Orders** | Shop orders with equipment + cables, tracking ordered vs. received, with pull-order and receiving-checklist exports (customizable formats). |
 | **Packing → Labels** | Design reusable case-label templates (freeform canvas, show name + logo) and print two-up on Uline S-19323 sheets. |
@@ -58,6 +59,7 @@ See **[[Features]]** for the details on each.
 
 ## Big features
 
+- **[[Lighting]]** — the lighting rig synced live with Vectorworks Spotlight (standing in for Lightwright), universes linked to DMX nodes, overlap checks.
 - **[[Patching]]** — import the drawing's circuit report; check off patching end-to-end as you wire the show.
 - **[[Show Server]]** — serve the open show over the production WiFi; crew receive gear and patch from their phones (QR codes on equipment).
 - **[[Vectorworks sync]]** — link ConnectCAD devices to the app and push data onto the drawing.
@@ -90,5 +92,7 @@ The full guides live in the repo and are the source of truth:
 - **Changes not showing on my other computer** — let Dropbox finish syncing and make the project folder **available offline**; never open the same project on two machines at once.
 - **An export looks off** — check which **export format** is selected in the Export menu (switch to Default, or edit formats).
 - **An install kit says an installer wasn't found** — build kits on the computer where you added the installers (the library remembers their location on that machine).
+
+- **Lighting sync isn't picking anything up** — turn on Lightwright data exchange in Vectorworks' Spotlight preferences and open the drawing; the sync bar on **Lighting → Fixtures** shows the file it's watching.
 
 More in the [User Guide → Troubleshooting](https://github.com/gawad1234/vw-device-manager/blob/master/docs/USER-GUIDE.md#troubleshooting).

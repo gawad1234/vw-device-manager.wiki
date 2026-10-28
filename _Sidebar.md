@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Features]]
+- [[Lighting]]
 - [[Patching]]
 - [[Show Server]]
 - [[Vectorworks sync]]
