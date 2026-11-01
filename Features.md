@@ -44,7 +44,7 @@ Cable **bundles** (name, color, from/to, length, notes) each holding **cables** 
 Import a manufacturer sticker template (Word .docx or PDF — OnlineLabels, Avery…), design the sticker in the freeform designer (cable name, this end → other end, type, length, bundle color…), and print one sticker for each end of every cable in the looms you pick — starting on any sticker, with a per-sheet printer nudge and an alignment test page. See **[[Loom labels]]**.
 
 ## Lighting
-The lighting rig, Lightwright-style: **Fixtures** (position, unit, type, mode, purpose, channel, universe/address, color, gobos, dimmer, circuit, user fields, notes), **Universes** (a 512-address grid per universe, overlaps in red, linked to a DMX node from Devices), **Fixture types** (modes + footprints, shared by every show) and **Paperwork** (hookups, schedules, patch and pull lists from your own templates — your columns, drag to resize, PDF/Excel/CSV). **Live two-way sync with Vectorworks Spotlight** through its Lightwright exchange file. *(beta)* See **[[Lighting]]**.
+The lighting rig, Lightwright-style: **Fixtures** (position, unit, type, mode, purpose, channel, universe/address, color, gobos, dimmer, circuit, user fields, notes), **Universes** (a 512-address grid per universe, overlaps in red, linked to a DMX node from Devices), **Fixture types** (modes + footprints, shared by every show) and lighting paperwork through **[[Paperwork]]**. **Live two-way sync with Vectorworks Spotlight** through its Lightwright exchange file. *(beta)* See **[[Lighting]]**.
 
 ## Patching
 Import a ConnectCAD **circuit report** and check off patching end-to-end. See **[[Patching]]**.
@@ -57,6 +57,9 @@ Design reusable **case-label templates** on a freeform canvas (text, boxes, line
 
 ## Packing → Cases
 A **packing manager**: each case has a name, custom fields, and a contents list. Pick a template, check cases, set copies, and print — the template fills in `{Case}`, `{Contents}`, `{Show}` and your fields automatically.
+
+## Paperwork
+Every table-style export — pull sheet, cable schedule, device list, IP schedule, the load sheet's case list and the lighting reports — is laid out by a template you can change: pick and rename columns, drag edges to resize, section, sort, count, merge repeats. Changes flow into the normal Export menus, and you can build your own templates from cables, devices, ports, cases or fixtures. See **[[Paperwork]]**.
 
 ## Settings
 - **Company branding** — your company name + logo as a letterhead on all paperwork (shared across shows).

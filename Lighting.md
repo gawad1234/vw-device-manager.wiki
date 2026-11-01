@@ -35,11 +35,6 @@ Each instrument type's **modes** and **footprint** (DMX addresses per mode), sha
 
 ## Paperwork
 
-Lighting paperwork from templates you design, shared by every show. Starters: **Channel hookup**, **Instrument schedule** (a section per position), **Patch (by address)**, **Color schedule** and **Gobo pull list**.
-
-- **Columns:** **+ Column**, then click a heading to choose what it shows (any fixture field, or a blank write-in column), rename it, move it or remove it. **Drag any column edge** — in the heading or down the table — to resize; the PDF keeps the proportions.
-- **Rows:** one per fixture, or **Count** (one row per combination, e.g. color + type, with how many).
-- **Section by** any field, two sort levels, portrait/landscape, text size.
-- Export **PDF**, **Excel** (with your column widths) or **CSV**. Tables use your **Table style** (Settings).
+Lighting reports — channel hookup, instrument schedule, patch, color and gobo pull lists — are templates on the **[[Paperwork]]** page.
 
 More in the [User Guide → Lighting](https://github.com/gawad1234/vw-device-manager/blob/master/docs/USER-GUIDE.md#lighting).
