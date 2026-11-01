@@ -27,10 +27,19 @@ The **To check** list flags overlapping addresses in a universe, fixtures that r
 
 ## Universes
 
-One card per universe: addresses used out of 512, a bar of what's patched where (overlaps in red), the fixture list with address ranges, and a picker for the **DMX node** (any device from Devices) and its port.
+One card per universe: addresses used out of 512, a **grid of all 512 addresses** that fills with each fixture in its own color (its first address shows its channel; overlaps are striped red, hover for who's on an address), the fixture list with address ranges, and a picker for the **DMX node** (any device from Devices) and its port.
 
 ## Fixture types
 
 Each instrument type's **modes** and **footprint** (DMX addresses per mode), shared by every show. The overlap check uses these; an unknown footprint counts as 1 and is flagged.
+
+## Paperwork
+
+Lighting paperwork from templates you design, shared by every show. Starters: **Channel hookup**, **Instrument schedule** (a section per position), **Patch (by address)**, **Color schedule** and **Gobo pull list**.
+
+- **Columns:** **+ Column**, then click a heading to choose what it shows (any fixture field, or a blank write-in column), rename it, move it or remove it. **Drag any column edge** — in the heading or down the table — to resize; the PDF keeps the proportions.
+- **Rows:** one per fixture, or **Count** (one row per combination, e.g. color + type, with how many).
+- **Section by** any field, two sort levels, portrait/landscape, text size.
+- Export **PDF**, **Excel** (with your column widths) or **CSV**. Tables use your **Table style** (Settings).
 
 More in the [User Guide → Lighting](https://github.com/gawad1234/vw-device-manager/blob/master/docs/USER-GUIDE.md#lighting).

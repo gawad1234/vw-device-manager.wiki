@@ -44,7 +44,7 @@ Cable **bundles** (name, color, from/to, length, notes) each holding **cables** 
 Import a manufacturer sticker template (Word .docx or PDF — OnlineLabels, Avery…), design the sticker in the freeform designer (cable name, this end → other end, type, length, bundle color…), and print one sticker for each end of every cable in the looms you pick — starting on any sticker, with a per-sheet printer nudge and an alignment test page. See **[[Loom labels]]**.
 
 ## Lighting
-The lighting rig, Lightwright-style: **Fixtures** (position, unit, type, mode, purpose, channel, universe/address, color, gobos, dimmer, circuit, user fields, notes), **Universes** (a 512-address map per universe, overlaps in red, linked to a DMX node from Devices) and **Fixture types** (modes + footprints, shared by every show). **Live two-way sync with Vectorworks Spotlight** through its Lightwright exchange file. *(beta)* See **[[Lighting]]**.
+The lighting rig, Lightwright-style: **Fixtures** (position, unit, type, mode, purpose, channel, universe/address, color, gobos, dimmer, circuit, user fields, notes), **Universes** (a 512-address grid per universe, overlaps in red, linked to a DMX node from Devices), **Fixture types** (modes + footprints, shared by every show) and **Paperwork** (hookups, schedules, patch and pull lists from your own templates — your columns, drag to resize, PDF/Excel/CSV). **Live two-way sync with Vectorworks Spotlight** through its Lightwright exchange file. *(beta)* See **[[Lighting]]**.
 
 ## Patching
 Import a ConnectCAD **circuit report** and check off patching end-to-end. See **[[Patching]]**.
@@ -61,6 +61,7 @@ A **packing manager**: each case has a name, custom fields, and a contents list.
 ## Settings
 - **Company branding** — your company name + logo as a letterhead on all paperwork (shared across shows).
 - **Show branding** — show name + logo stamped on exports and the `{Show}` token.
+- **Table style** — one look for every Excel and PDF table: header colors, alternating row colors and lines, from presets or your own colors.
 - **Network signal types** and **Cable types** — the shared library (across all projects).
 - **Device categories** and **Manage kits**.
 - **Switch config generator** — house base template + admin login for switch configs.
