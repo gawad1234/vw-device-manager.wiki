@@ -12,6 +12,8 @@ The device window has **Details / Ports / Connections** tabs.
 
 **Switches:** flag a device as a switch and it gains **Management IP** + **Out-of-band (OOB) IP**; its ports become VLAN-only and show what's patched into them. Ports with the same **LAG** name become one combined interface. A full **NETGEAR M4350 config** per switch is generated from your house template (*Settings → Switch config generator*) and downloadable from the switch's Show Server page. Validation flags **duplicate IPs** and **IPs outside their subnet** automatically.
 
+**IP sheet:** switch Devices from **List** to **IP sheet** to edit every port's IP and VLAN (plus switch Mgmt/OOB IPs) in one spreadsheet — type, use Enter/arrows, or paste a column from Excel. Same duplicate / outside-subnet checks as the device window.
+
 **Exports:** device list and IP schedule (PDF / Excel / CSV).
 
 ## Devices → Projectors
@@ -30,6 +32,7 @@ Your networks / VLANs — name, CIDR (e.g. `10.0.20.0/24`), VLAN tag, gateway, n
 Build a **Hyper-V VLAN trunk** for a Windows host — one untagged adapter plus one per tagged VLAN, each with its own IP. Build the list by hand or pull it from the project's subnets, then:
 - **Generate script** — a ready-to-run PowerShell `.ps1`, or
 - **Export JSON** — a config file for the standalone [[Host tools|Host tools]] VLAN Manager GUI.
+- **Save VLAN Manager…** — writes that GUI (two PowerShell files) to a folder, ready to copy to the host.
 
 ## Schedule → Crew
 A shared crew directory (kept only in your own files) and a per-show date grid: working / off, call and end times, a phase per day, and day-rate or hourly + overtime costs with show totals. See **[[Schedule]]**.
@@ -50,7 +53,7 @@ The lighting rig, Lightwright-style: **Fixtures** (position, unit, type, mode, p
 Import a ConnectCAD **circuit report** and check off patching end-to-end. See **[[Patching]]**.
 
 ## Orders
-Shop orders with equipment + cable line items, tracking **ordered vs. received**. Import a bill of materials from the drawing, paste from Excel, and export **pull orders** and **receiving checklists** (PDF/Excel/CSV) with change-highlighting. Export layout is customizable with saved **format templates** ("order types"). **Auto-add kits** (*Settings → Manage kits*) add companion items automatically — triggers match name, model or manufacturer and support `*` wildcards.
+Shop orders with equipment + cable line items, tracking **ordered vs. received**. Import a bill of materials from the drawing, paste from Excel, and export **pull orders** and **receiving checklists** (PDF/Excel/CSV) with change-highlighting. Export layout is customizable with saved **format templates** ("order types"): columns, your own header text, widths (type them or drag column edges in a live preview), grouping, sort, orientation and text size. **Auto-add kits** (*Settings → Manage kits*) add companion items automatically — triggers match name, model or manufacturer and support `*` wildcards.
 
 ## Packing → Labels
 Design reusable **case-label templates** on a freeform canvas (text, boxes, lines, your show name + logo), then print them two-up on **Uline S-19323** sheets.
@@ -64,7 +67,7 @@ Every table-style export — pull sheet, cable schedule, device list, IP schedul
 ## Settings
 - **Company branding** — your company name + logo as a letterhead on all paperwork (shared across shows).
 - **Show branding** — show name + logo stamped on exports and the `{Show}` token.
-- **Table style** — one look for every Excel and PDF table: header colors, alternating row colors and lines, from presets or your own colors.
+- **Table style** — one look for every Excel and PDF table: font, header colors / size / bold / capitals, alternating row colors, lines and padding, from presets or your own choices.
 - **Network signal types** and **Cable types** — the shared library (across all projects).
 - **Device categories** and **Manage kits**.
 - **Switch config generator** — house base template + admin login for switch configs.

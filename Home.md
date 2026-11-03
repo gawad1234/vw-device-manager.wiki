@@ -36,12 +36,12 @@ Everything lives in **projects** — one `.vwdm` file per show (a plain SQLite d
 
 | Tab | What it's for |
 |---|---|
-| **Devices** | Every device, its ports, IPs, VLANs, MAC, type and location (Details / Ports / Connections tabs). Switches get management/OOB IPs, VLAN-only ports, LAGs and a generated NETGEAR config. Warns on duplicate IPs and IPs outside their subnet. |
+| **Devices** | Every device, its ports, IPs, VLANs, MAC, type and location (Details / Ports / Connections tabs). Switches get management/OOB IPs, VLAN-only ports, LAGs and a generated NETGEAR config. Warns on duplicate IPs and IPs outside their subnet. **IP sheet** edits every IP and VLAN like a spreadsheet. |
 | **Devices → Projectors** | Panasonic PT-RZ / PT-RQ setup — command list for Multi Monitoring & Control + a setup sheet per projector. *(beta)* See **[[Projectors]]**. |
 | **Devices → Wallpapers** | Branded desktop wallpapers per show computer. |
 | **Devices → Software** | Windows installer library → a USB install kit per computer with a one-click silent `Install.bat`. *(beta)* See **[[Software kits]]**. |
 | **Networking → Subnets** | Your networks/VLANs (name, CIDR, VLAN tag, gateway). |
-| **Networking → Configs** | Generate a Hyper-V VLAN trunk — a ready-to-run PowerShell script, or JSON for the standalone **VLAN Manager** host tool. |
+| **Networking → Configs** | Generate a Hyper-V VLAN trunk — a ready-to-run PowerShell script, or JSON for the standalone **VLAN Manager** host tool, which **Save VLAN Manager…** writes to a folder for you. |
 | **Schedule → Crew** | Crew directory, per-show date grid (working/off, call times, phases), day-rate or hourly + OT costs. *(beta)* See **[[Schedule]]**. |
 | **Schedule → Trucking** | Trucks and trips (addresses, dock slots, on-arrival contact, cases on board) + printable **truck load sheets**. *(beta)* See **[[Schedule]]**. |
 | **Cables → Loom labels** | Import a sticker sheet template (Word / PDF), design the sticker, print one for each end of every cable in a loom. See **[[Loom labels]]**. |
@@ -49,7 +49,7 @@ Everything lives in **projects** — one `.vwdm` file per show (a plain SQLite d
 | **Lighting** | Fixtures, universes and fixture types, Lightwright-style, with **live two-way sync with Vectorworks Spotlight**, patch checks (overlaps, past 512, unlinked universes), and a 512-address grid per universe. *(beta)* See **[[Lighting]]**. |
 | **Paperwork** | Every table-style export (pull sheet, IP schedule, device list, load sheet, lighting reports) laid out by templates you control — your columns, drag to resize — plus your own templates. See **[[Paperwork]]**. |
 | **Patching** | Import a ConnectCAD **circuit report** and track patching **per end** (From ✓ / To ✓) plus **Tested**, for the whole show or per device. |
-| **Orders** | Shop orders with equipment + cables, tracking ordered vs. received, with pull-order and receiving-checklist exports (customizable formats). |
+| **Orders** | Shop orders with equipment + cables, tracking ordered vs. received, with pull-order and receiving-checklist exports (customizable formats: columns, header text, drag-to-resize widths, text size). |
 | **Packing → Labels** | Design reusable case-label templates (freeform canvas, show name + logo) and print two-up on Uline S-19323 sheets. |
 | **Packing → Cases** | A packing manager: list what's in each case and print labels from a template. |
 | **Settings** | Company + show branding, the **table style** for every export, the shared libraries, auto-add kits, the switch-config template, updates, and the **Show Server** — which also lets other computers **join** the show. See **[[Sharing a show]]**. |
