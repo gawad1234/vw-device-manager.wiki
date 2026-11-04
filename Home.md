@@ -49,7 +49,7 @@ Everything lives in **projects** — one `.vwdm` file per show (a plain SQLite d
 | **Lighting** | Fixtures, universes and fixture types, Lightwright-style, with **live two-way sync with Vectorworks Spotlight**, patch checks (overlaps, past 512, unlinked universes), and a 512-address grid per universe. *(beta)* See **[[Lighting]]**. |
 | **Paperwork** | Every table-style export (pull sheet, IP schedule, device list, load sheet, lighting reports) laid out by templates you control — your columns, drag to resize — plus your own templates. See **[[Paperwork]]**. |
 | **Patching** | Import a ConnectCAD **circuit report** and track patching **per end** (From ✓ / To ✓) plus **Tested**, for the whole show or per device. |
-| **Orders** | Shop orders with equipment + cables, tracking ordered vs. received, with pull-order and receiving-checklist exports (customizable formats: columns, header text, drag-to-resize widths, text size). |
+| **Orders** | Shop orders with equipment + cables, tracking ordered vs. received, with pull-order and receiving-checklist exports (customizable formats: columns, header text, drag-to-resize widths, text size, and a ready-made **Equipment list** layout with Old/New qty and Balance). |
 | **Packing → Labels** | Design reusable case-label templates (freeform canvas, show name + logo) and print two-up on Uline S-19323 sheets. |
 | **Packing → Cases** | A packing manager: list what's in each case and print labels from a template. |
 | **Settings** | Company + show branding, the **table style** for every export, the shared libraries, auto-add kits, the switch-config template, updates, and the **Show Server** — which also lets other computers **join** the show. See **[[Sharing a show]]**. |
