@@ -4,7 +4,7 @@ A small **GUI for managing a Hyper-V host's VLAN adapters** — see the VLANs th
 
 > Windows only. Needs Windows 10/11 **Pro / Enterprise / Education** with Hyper-V enabled, and administrator rights. Runs on built-in Windows PowerShell — no install.
 
-**Get it from the app:** in Device Manager open **Networking → Configs** and click **Save VLAN Manager…** — it writes a `VLAN Manager` folder with both files. Copy that folder to the Windows host. (The same files are in the repo's **[`host-tools/`](https://github.com/gawad1234/vw-device-manager/tree/master/host-tools)** folder.) Keep the two files together:
+**Get it from the app:** in Device Manager open **Network → Configs** and click **Save VLAN Manager…** — it writes a `VLAN Manager` folder with both files. Copy that folder to the Windows host. (The same files are in the repo's **[`host-tools/`](https://github.com/gawad1234/vw-device-manager/tree/master/host-tools)** folder.) Keep the two files together:
 
 | File | What it is |
 |---|---|

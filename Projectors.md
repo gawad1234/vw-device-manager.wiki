@@ -1,6 +1,6 @@
 # Projectors (Panasonic)
 
-**Devices → Projectors** helps set up **Panasonic PT-RZ / PT-RQ** laser projectors. *Beta — the commands haven't been tested on a real projector yet.*
+**Network → Projectors** helps set up **Panasonic PT-RZ / PT-RQ** laser projectors. *Beta — the commands haven't been tested on a real projector yet.*
 
 ## Set one up
 

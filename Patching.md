@@ -23,6 +23,12 @@ Each circuit also has a free-text **note**.
 - **Patching tab** — the whole-show list. Filter by device / rack / signal / status, group by rack, device, or signal, and watch the live totals (fully patched, one-end-only, tested).
 - **Devices tab** — each device's **Connections** tab shows its own circuits, with this-end checkboxes and a badge for whether the far end is done.
 
+## Patch sheets
+
+Paper for anyone patching without the app. On the **Patching** tab click **Patch sheets…**, tick the devices (search, **Select all**) and choose **PDF**, **Excel** or **CSV**. Each device gets its own page (or Excel sheet): its **Inputs**, then its **Outputs**, each line reading source → destination, e.g. `MEDIA-01 › OUT 1` → `MTX-1 › IN 1` on a video matrix's sheet, with the signal, cable number and a Patched box to tick.
+
+A device's **Connections** tab has **Print patch sheet** for that one device. **Edit layout…** opens the *Patch sheet* template in [[Paperwork]] to change the columns.
+
 ## From a phone
 
 With the [[Show Server]] running, crew can patch from their phones — open a device (or scan its QR code) and tick off its connections as they wire them.

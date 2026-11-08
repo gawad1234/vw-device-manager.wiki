@@ -6,6 +6,7 @@
 |---|---|---|
 | Cables | Pull sheet, Cable schedule | Cables → Export |
 | Devices & network | Device list; IP schedule — switches + IP schedule — devices (printed together) | Devices → Export |
+| Cables | Patch sheet (one device) | Patching → Patch sheets |
 | Trucking | Truck load sheet (case list) | each load sheet's case table |
 | Lighting | Channel hookup, Instrument schedule, Patch, Color schedule, Gobo pull list | exported from Paperwork |
 
@@ -19,6 +20,10 @@ Change a built-in template and its export changes everywhere — PDF, Excel and 
 - **Section by** any field (a bundle with its color and route, a device category, a hanging position), up to three sort levels.
 - **Merge repeats** in the first N columns — how the IP schedule shows each device once beside its ports.
 - Portrait/landscape and text size. Colors, stripes and lines come from **Settings → Table style**.
+
+## Header
+
+**Settings → Paperwork header** sets what prints at the top of every PDF and where: company logo, company name, show name, document title, a line of your own (e.g. the production office number), the date printed and the show logo can each go **left**, **center**, **right** or be **hidden**, plus the logo height and a line under the header. A live preview uses the open show's names and logos. One layout for all shows; **Reset** puts back the standard look. (The Equipment-list order layout keeps its own title band.)
 
 ## Your own templates
 

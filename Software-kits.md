@@ -1,6 +1,6 @@
 # Software install kits (Windows)
 
-**Devices → Software** builds a USB-ready install kit per show computer: plug it in, double-click **Install.bat**, walk away. *Windows only for now; beta.*
+**Network → Software** builds a USB-ready install kit per show computer: plug it in, double-click **Install.bat**, walk away. *Windows only for now; beta.*
 
 ## 1. Build the software library
 

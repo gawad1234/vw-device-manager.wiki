@@ -15,6 +15,10 @@ The on/off switch and port are **per-computer** (they say *which machine* is the
 
 > The first time it starts, your OS asks to **allow incoming connections** — say yes (choose *Private network* on Windows). It's plain HTTP on your trusted production LAN.
 
+## On a phone
+
+The site is a phone app: **Home**, **Receive**, **Devices** and **Patch** tabs along the bottom. **Home → Add to Home Screen** shows how to give it its own icon and full-screen view (no App Store). It still needs the show WiFi; scan device QR codes with the phone's Camera app.
+
 ## What crew can do
 
 - **Receiving** — open an order, enter how many of each item actually arrived and any notes; it writes back to the project and the desktop updates live.
