@@ -59,7 +59,7 @@ Shop orders with equipment + cable line items, tracking **ordered vs. received**
 Design reusable **case-label templates** on a freeform canvas (text, boxes, lines, your show name + logo), then print them two-up on **Uline S-19323** sheets.
 
 ## Packing → Cases
-A **packing manager**: each case has a name, custom fields, and a contents list. Pick a template, check cases, set copies, and print — the template fills in `{Case}`, `{Contents}`, `{Show}` and your fields automatically.
+A **packing manager**: each case has a name, custom fields, and a contents list. Pick a template, check cases, set copies (2 each by default), and print — the template fills in `{Case}`, `{Contents}`, `{Show}` and your fields automatically.
 
 ## Paperwork
 Every table-style export — pull sheet, cable schedule, device list, IP schedule, patch sheet, the load sheet's case list and the lighting reports — is laid out by a template you can change: pick and rename columns, drag edges to resize, section, sort, count, merge repeats. Changes flow into the normal Export menus, and you can build your own templates from cables, devices, ports, cases or fixtures. See **[[Paperwork]]**.
