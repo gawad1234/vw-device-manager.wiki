@@ -23,7 +23,7 @@ Change a built-in template and its export changes everywhere — PDF, Excel and 
 
 ## Header
 
-**Settings → Paperwork header** sets what prints at the top of every PDF and where: company logo, company name, show name, document title, a line of your own (e.g. the production office number), the date printed and the show logo can each go **left**, **center**, **right** or be **hidden**, plus the logo height and a line under the header. A live preview uses the open show's names and logos. One layout for all shows; **Reset** puts back the standard look. (The Equipment-list order layout keeps its own title band.)
+**Settings → Paperwork header** sets what prints at the top of every PDF and where: company logo, company name, show name, document title, a line of your own (e.g. the production office number), the date printed and the show logo can each go **left**, **center**, **right** or be **hidden**, plus the logo height, a line under the header and a **Company logo watermark** (your company logo large and faint behind every page of every PDF). A live preview uses the open show's names and logos. One layout for all shows; **Reset** puts back the standard look. (The Equipment-list order layout keeps its own title band.)
 
 ## Your own templates
 

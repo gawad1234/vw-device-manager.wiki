@@ -2,6 +2,8 @@
 
 Device Manager is the **database**; a set of Python scripts run **inside Vectorworks** (Script Palette) to link ConnectCAD devices to rows in the app and push the data onto the drawing.
 
+**Menu commands (v2.14.0+):** *Link Selected* and *Sync to Drawing* can be installed as Vectorworks menu commands (**Tools › Partner Products › Device Manager**; *Third-party* before VW 2027) instead of running from the Script Palette, and the scripts now create the `VWDM Sync` / `VWDM Port` record formats themselves.
+
 The sync is one-directional: the app is the source of truth for the `vwdm_*` fields, and the device *name* is the one field read back from Vectorworks (once, at link time).
 
 **Full setup and workflow** — including the one-time `VWDM Sync` / `VWDM Port` record formats and the link → sync steps — live in the repo:

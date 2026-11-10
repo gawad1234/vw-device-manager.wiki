@@ -67,7 +67,7 @@ Every table-style export — pull sheet, cable schedule, device list, IP schedul
 ## Settings
 - **Company branding** — your company name + logo as a letterhead on all paperwork (shared across shows).
 - **Show branding** — show name + logo stamped on exports and the `{Show}` token.
-- **Paperwork header** — where the logos, names, document title, date and a line of your own sit at the top of every PDF (left / center / right / hidden).
+- **Paperwork header** — where the logos, names, document title, date and a line of your own sit at the top of every PDF (left / center / right / hidden), plus an optional company-logo watermark on every page.
 - **Table style** — one look for every Excel and PDF table: font, header colors / size / bold / capitals, alternating row colors, lines and padding, from presets or your own choices.
 - **Network signal types** and **Cable types** — the shared library (across all projects).
 - **Device categories** and **Manage kits**.
@@ -75,4 +75,4 @@ Every table-style export — pull sheet, cable schedule, device list, IP schedul
 - **Shared library** — pick the folder the shared library lives in (e.g. one in Dropbox) so every computer uses the same crew, kits and templates.
 - **Updates** — automatic/manual update checks.
 - **Show Server** — the LAN web server. See **[[Show Server]]**.
-- **Sharing a show** *(beta, view-only)* — other computers running Device Manager join the show open on the host (project menu → *Join a show on the network…*, manager PIN) and see it update live. See **[[Sharing a show]]**.
+- **Sharing a show** *(beta, view-only)* — other computers running Device Manager join the show open on the host (project menu → *Join a show on the network…* lists the shows it finds — pick one, enter the manager PIN) and see it update live. See **[[Sharing a show]]**.
