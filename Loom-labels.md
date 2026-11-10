@@ -14,7 +14,9 @@ The app reads every label's exact position and size and shows the sheet — e.g.
 
 Each new sheet type starts with a design: a **bundle-color bar**, the **cable name**, and **this end → other end**. **Edit design…** opens the freeform designer at the sticker's size. Fields you can type into text:
 
-`{Cable}` `{This end}` `{Other end}` `{From}` `{To}` `{Type}` `{Length}` `{Bundle}` `{End}` `{Notes}` `{Show}`
+`{Cable}` `{This end}` `{Other end}` `{From}` `{To}` `{Type}` `{Length}` `{Bundle}` `{End}` `{Gender}` `{Notes}` `{Show}`
+
+`{Gender}` is for XLR: on a cable whose type has *XLR* in its name it prints **M** on the source end's sticker and **F** on the destination end's (blank on other cables).
 
 Any color can be set to **Bundle color** so every sticker matches its loom.
 
