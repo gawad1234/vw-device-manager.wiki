@@ -2,6 +2,8 @@
 
 **Paperwork** (in the sidebar) lays out every table-style export from templates you control, and lets you build your own. Templates are shared by every show and save as you edit.
 
+![A channel hookup PDF with the company letterhead and logo watermark](https://raw.githubusercontent.com/gawad1234/vw-device-manager/master/docs/images/lighting-paperwork.jpg)
+
 | Area | Built-in templates | Used by |
 |---|---|---|
 | Cables | Pull sheet, Cable schedule | Cables → Export |

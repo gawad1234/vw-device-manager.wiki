@@ -4,6 +4,8 @@
 
 Several computers can look at the same show at once over the show network. One computer — the **host**, usually the Vectorworks machine — keeps the `.vwdm` file; the others **join** it through the host's [[Show Server]].
 
+![Join a show: shows on this network are listed](https://raw.githubusercontent.com/gawad1234/vw-device-manager/master/docs/images/join-show.jpg)
+
 ## Set up the host
 1. Open the show on the computer that has the `.vwdm` (don't move it to a shared folder or NAS — SQLite isn't safe there).
 2. **Settings → Show Server**: turn it on and set a **manager PIN**. Joining is refused until a manager PIN is set, because joined computers can read the crew directory.
