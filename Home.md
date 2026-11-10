@@ -36,7 +36,7 @@ Everything lives in **projects** — one `.vwdm` file per show (a plain SQLite d
 
 | Tab | What it's for |
 |---|---|
-| **Devices** | Every device, its ports, IPs, VLANs, MAC, type and location (Details / Ports / Connections tabs). Switches get management/OOB IPs, VLAN-only ports, LAGs and a generated NETGEAR config. Warns on duplicate IPs and IPs outside their subnet. **IP sheet** edits every IP and VLAN like a spreadsheet. |
+| **Devices** | Every device, its ports, IPs, VLANs, MAC, type and location (Details / Ports / Connections tabs). Switches get management/OOB IPs, VLAN-only ports, LAGs and a generated NETGEAR config. Warns on duplicate IPs and IPs outside their subnet. **IP sheet** edits every IP and VLAN like a spreadsheet. **Import ShowSandbox…** brings in a show planned in ShowSandbox. |
 | **Network → Projectors** | Panasonic PT-RZ / PT-RQ setup — command list for Multi Monitoring & Control + a setup sheet per projector. *(beta)* See **[[Projectors]]**. |
 | **Network → Wallpapers** | Branded desktop wallpapers per show computer. |
 | **Network → Software** | Windows installer library → a USB install kit per computer with a one-click silent `Install.bat`. *(beta)* See **[[Software kits]]**. |
@@ -48,7 +48,7 @@ Everything lives in **projects** — one `.vwdm` file per show (a plain SQLite d
 | **Cables** | Cable bundles + individual cables (type, color, length, endpoints, pulled/labeled). Export pull sheets, schedules, and cable labels. |
 | **Lighting** | Fixtures, universes and fixture types, Lightwright-style, with **live two-way sync with Vectorworks Spotlight**, patch checks (overlaps, past 512, unlinked universes), and a 512-address grid per universe. *(beta)* See **[[Lighting]]**. |
 | **Paperwork** | Every table-style export (pull sheet, IP schedule, device list, patch sheet, load sheet, lighting reports) laid out by templates you control — your columns, drag to resize — plus your own templates. See **[[Paperwork]]**. |
-| **Patching** | Import a ConnectCAD **circuit report** and track patching **per end** (From ✓ / To ✓) plus **Tested**, for the whole show or per device, and print a **patch sheet** per device. |
+| **Patching** | Import a ConnectCAD **circuit report** (or start from a ShowSandbox show) and track patching **per end** (From ✓ / To ✓) plus **Tested**, for the whole show or per device, and print a **patch sheet** per device. |
 | **Orders** | Shop orders with equipment + cables, tracking ordered vs. received, with pull-order and receiving-checklist exports (customizable formats: columns, header text, drag-to-resize widths, text size, and a ready-made **Equipment list** layout with Old/New qty and Balance). |
 | **Packing → Case labels** | Design reusable case-label templates (freeform canvas, show name + logo) and print two-up on Uline S-19323 sheets. |
 | **Packing → Cases** | A packing manager: list what's in each case and print labels from a template. |
@@ -62,6 +62,7 @@ See **[[Features]]** for the details on each.
 
 - **[[Lighting]]** — the lighting rig synced live with Vectorworks Spotlight (standing in for Lightwright), universes linked to DMX nodes, overlap checks.
 - **[[Patching]]** — import the drawing's circuit report; check off patching end-to-end as you wire the show.
+- **[[ShowSandbox import]]** — bring a show planned in ShowSandbox in: devices, ports and IPs, cables, patching circuits.
 - **[[Show Server]]** — serve the open show over the production WiFi; crew receive gear and patch from their phones (QR codes on equipment).
 - **[[Vectorworks sync]]** — link ConnectCAD devices to the app and push data onto the drawing.
 - **[[Host tools]]** — a standalone Windows **VLAN Manager** GUI for Hyper-V hosts.

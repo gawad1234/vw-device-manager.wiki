@@ -5,7 +5,7 @@
 ## 1. Import the sheet's template
 
 **Import sticker template…** and pick the manufacturer's template file:
-- **Word (.docx)** — e.g. OnlineLabels or Avery Word templates.
+- **Word (.docx, or older .doc)** — e.g. OnlineLabels or Avery Word templates.
 - **PDF** — manufacturer PDF templates (the label outlines on page 1).
 
 The app reads every label's exact position and size and shows the sheet — e.g. *OL25: 80 labels, 1.75″ × 0.5″*. Sheet types are kept in your shared library for every show.

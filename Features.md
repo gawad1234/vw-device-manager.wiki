@@ -14,6 +14,8 @@ The device window has **Details / Ports / Connections** tabs.
 
 **IP sheet:** switch Devices from **List** to **IP sheet** to edit every port's IP and VLAN (plus switch Mgmt/OOB IPs) in one spreadsheet — type, use Enter/arrows, or paste a column from Excel. Same duplicate / outside-subnet checks as the device window.
 
+**Import ShowSandbox…** brings in a show planned in ShowSandbox — devices, network ports and IPs, cables and patching circuits — and can be re-run safely. See **[[ShowSandbox import]]**.
+
 **Exports:** device list and IP schedule (PDF / Excel / CSV).
 
 ## Network → Projectors
@@ -50,7 +52,7 @@ Import a manufacturer sticker template (Word .docx or PDF — OnlineLabels, Aver
 The lighting rig, Lightwright-style: **Fixtures** (position, unit, type, mode, purpose, channel, universe/address, color, gobos, dimmer, circuit, user fields, notes), **Universes** (a 512-address grid per universe, overlaps in red, linked to a DMX node from Devices), **Fixture types** (modes + footprints, shared by every show) and lighting paperwork through **[[Paperwork]]**. **Live two-way sync with Vectorworks Spotlight** through its Lightwright exchange file. *(beta)* See **[[Lighting]]**.
 
 ## Patching
-Import a ConnectCAD **circuit report**, check off patching end-to-end, and print a **patch sheet** per device (what feeds each input, where each output goes) for anyone patching without the app. See **[[Patching]]**.
+Import a ConnectCAD **circuit report** (or start from a [[ShowSandbox import]]), check off patching end-to-end, and print a **patch sheet** per device (what feeds each input, where each output goes) for anyone patching without the app. See **[[Patching]]**.
 
 ## Orders
 Shop orders with equipment + cable line items, tracking **ordered vs. received**. Import a bill of materials from the drawing, paste from Excel, and export **pull orders** and **receiving checklists** (PDF/Excel/CSV) with change-highlighting. Export layout is customizable with saved **format templates** ("order types"): columns, your own header text, widths (type them or drag column edges in a live preview), grouping, sort, orientation, text size and **layout** — *Standard table* or *Equipment list* (title band, a band per category with its headings, row lines, an amber **Balance** pill, notes under the item; **+ Equipment list** adds a ready-made one). An **Old qty** column shows each item's quantity on the previous export. **Auto-add kits** (*Settings → Manage kits*) add companion items automatically — triggers match name, model or manufacturer and support `*` wildcards. Companions follow the item's quantity (up, down, or off when the item is deleted) and also apply on import and paste.

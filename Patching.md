@@ -8,6 +8,8 @@ In Vectorworks/ConnectCAD, export an **All Layers Circuit Report** to CSV. On th
 
 **Re-importing** re-syncs from the drawing and **keeps your checkmarks**: it adds new circuits, updates existing ones, and removes circuits that are no longer in the report (the drawing is the source of truth for which circuits exist). If the file you pick has no circuits in it (the wrong file), nothing is removed. Patch status lives only in the app — nothing is written back to Vectorworks.
 
+**From ShowSandbox:** the [[ShowSandbox import]] also creates circuits, one per connection. It only *adds* circuits that aren't there yet — it never changes or removes circuits from the drawing's report, or their checkmarks.
+
 ## Per-end tracking
 
 Patching is tracked for **each end separately**:
