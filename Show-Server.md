@@ -25,6 +25,7 @@ The site is a phone app: **Home**, **Receive**, **Devices** and **Patch** tabs a
 - **Paperwork** — the IP schedule and device list.
 - **Devices** — a page per device (ports → VLANs, switch mgmt/OOB IPs, notes), each with its own **QR code**. Switch pages include the generated **switch config** with Copy and Download .cfg.
 - **Patching** — tick off a device's connections as they're wired (see [[Patching]]).
+- **Cable labels** — **🏷 Print label** on a cable on the Patch tab sends that cable's labels (both ends) to **VectorLabel** on the host: Device Manager drops a CSV into VectorLabel's watch folder (`Exports/<show>/`) and its Auto Print picks it up. Set the folder per computer in Settings → Show Server → Cable labels (default `Documents/VectorLabel`); the button only shows when the folder exists.
 - **Case labels** — view and print from a browser.
 - **Managers** get a printable **QR sheet** — stick a code on each piece of gear; scanning it opens that device's page.
 
