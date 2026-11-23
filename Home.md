@@ -36,7 +36,7 @@ Everything lives in **projects** — one `.vwdm` file per show (a plain SQLite d
 
 | Tab | What it's for |
 |---|---|
-| **Devices** | Every device, its ports, IPs, VLANs, MAC, type and location (Details / Ports / Connections tabs). Switches get management/OOB IPs, VLAN-only ports, LAGs and a generated NETGEAR config. Warns on duplicate IPs and IPs outside their subnet. **IP sheet** edits every IP and VLAN like a spreadsheet. **Import ShowSandbox…** brings in a show planned in ShowSandbox. |
+| **Devices** | Every device, its ports, IPs, VLANs, MAC, type and location (Details / Ports / Connections tabs). Switches get management/OOB IPs, VLAN-only ports, LAGs and a generated NETGEAR config. Warns on duplicate IPs and IPs outside their subnet. **IP sheet** edits every IP and VLAN like a spreadsheet. **Import ShowSandbox…** brings in a show planned in ShowSandbox. **Provisioning checklists** print a setup sheet per device with only the steps that apply to it. |
 | **Network → Projectors** | Panasonic PT-RZ / PT-RQ setup — command list for Multi Monitoring & Control + a setup sheet per projector. *(beta)* See **[[Projectors]]**. |
 | **Network → Wallpapers** | Branded desktop wallpapers per show computer. |
 | **Network → Software** | Windows installer library → a USB install kit per computer with a one-click silent `Install.bat`. *(beta)* See **[[Software kits]]**. |
@@ -47,6 +47,9 @@ Everything lives in **projects** — one `.vwdm` file per show (a plain SQLite d
 | **Cables → Loom labels** | Import a sticker sheet template (Word / PDF), design the sticker, print one for each end of every cable in a loom. See **[[Loom labels]]**. |
 | **Cables** | Cable bundles + individual cables (type, color, length, endpoints, pulled/labeled). Export pull sheets, schedules, and cable labels. |
 | **Lighting** | Fixtures, universes and fixture types, Lightwright-style, with **live two-way sync with Vectorworks Spotlight**, patch checks (overlaps, past 512, unlinked universes), and a 512-address grid per universe. *(beta)* See **[[Lighting]]**. |
+| **Program → Timecode** | Place Eos cues on a song's waveform; playing it fires them on the console over OSC. *(beta)* See **[[Program and Show]]**. |
+| **Program → sACN** | Listen to the lighting network: who's sending which universes, and live 512-channel levels. Choose the network adapter. See **[[Program and Show]]**. |
+| **Show → Status** | Pings every device every 30 s so you can see what's missing. |
 | **Paperwork** | Every table-style export (pull sheet, IP schedule, device list, patch sheet, load sheet, lighting reports) laid out by templates you control — your columns, drag to resize — plus your own templates. See **[[Paperwork]]**. |
 | **Patching** | Import a ConnectCAD **circuit report** (or start from a ShowSandbox show) and track patching **per end** (From ✓ / To ✓) plus **Tested**, for the whole show or per device, and print a **patch sheet** per device. |
 | **Orders** | Shop orders with equipment + cables, tracking ordered vs. received, with pull-order and receiving-checklist exports (customizable formats: columns, header text, drag-to-resize widths, text size, and a ready-made **Equipment list** layout with Old/New qty and Balance). |
@@ -61,6 +64,7 @@ See **[[Features]]** for the details on each.
 ## Big features
 
 - **[[Lighting]]** — the lighting rig synced live with Vectorworks Spotlight (standing in for Lightwright), universes linked to DMX nodes, overlap checks.
+- **[[Program and Show]]** — Prep / Program / Show modes, Eos Timecode, the sACN monitor and Show status.
 - **[[Patching]]** — import the drawing's circuit report; check off patching end-to-end as you wire the show.
 - **[[ShowSandbox import]]** — bring a show planned in ShowSandbox in: devices, ports and IPs, cables, patching circuits.
 - **[[Show Server]]** — serve the open show over the production WiFi; crew receive gear and patch from their phones (QR codes on equipment).

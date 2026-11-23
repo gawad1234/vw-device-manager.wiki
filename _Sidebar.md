@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Features]]
+- [[Program and Show]]
 - [[Lighting]]
 - [[Paperwork]]
 - [[Patching]]

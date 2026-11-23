@@ -16,6 +16,8 @@ The device window has **Details / Ports / Connections** tabs.
 
 **Import ShowSandbox…** brings in a show planned in ShowSandbox — devices, network ports and IPs, cables and patching circuits — and can be re-run safely. See **[[ShowSandbox import]]**.
 
+**Provisioning checklists** (Devices ⋯ → Provisioning checklists…) print a setup sheet per device with only the steps that apply to it — IPs per port, software, rack position. Edit the steps in Settings → Checklist.
+
 **Exports:** device list and IP schedule (PDF / Excel / CSV).
 
 ## Network → Projectors
@@ -50,6 +52,12 @@ Import a manufacturer sticker template (Word .docx or PDF — OnlineLabels, Aver
 
 ## Lighting
 The lighting rig, Lightwright-style: **Fixtures** (position, unit, type, mode, purpose, channel, universe/address, color, gobos, dimmer, circuit, user fields, notes), **Universes** (a 512-address grid per universe, overlaps in red, linked to a DMX node from Devices), **Fixture types** (modes + footprints, shared by every show) and lighting paperwork through **[[Paperwork]]**. **Live two-way sync with Vectorworks Spotlight** through its Lightwright exchange file. *(beta)* See **[[Lighting]]**.
+
+## Program → Timecode and sACN
+Timecode places Eos cues on a song's waveform and fires them over OSC. **+ Create cue** can name the new cue, and the app reads the list back to confirm the timecode took. sACN is a listen-only monitor: sources (name, IP, matching device), the universes they send and announce, a universe list, live 512-channel levels, and a network adapter picker. See **[[Program and Show]]**.
+
+## Show → Status
+Pings every device about every 30 seconds and shows which ones answer.
 
 ## Patching
 Import a ConnectCAD **circuit report** (or start from a [[ShowSandbox import]]), check off patching end-to-end, and print a **patch sheet** per device (what feeds each input, where each output goes) for anyone patching without the app. See **[[Patching]]**.
