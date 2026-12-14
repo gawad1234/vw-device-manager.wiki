@@ -54,7 +54,7 @@ Import a manufacturer sticker template (Word .docx or PDF — OnlineLabels, Aver
 The lighting rig, Lightwright-style: **Fixtures** (position, unit, type, mode, purpose, channel, universe/address, color, gobos, dimmer, circuit, user fields, notes), **Universes** (a 512-address grid per universe, overlaps in red, linked to a DMX node from Devices), **Fixture types** (modes + footprints, shared by every show) and lighting paperwork through **[[Paperwork]]**. **Live two-way sync with Vectorworks Spotlight** through its Lightwright exchange file. *(beta)* See **[[Lighting]]**.
 
 ## Program → Timecode and sACN
-Timecode places Eos cues on a song's waveform and fires them over OSC. **+ Create cue** can name the new cue, and the app reads the list back to confirm the timecode took. sACN is a listen-only monitor: sources (name, IP, matching device), the universes they send and announce, a universe list, live 512-channel levels, and a network adapter picker. See **[[Program and Show]]**.
+Timecode places Eos cues on a song's waveform and fires them over OSC. **+ Create cue** can name the new cue, and the app reads the list back to confirm the timecode took. You can type timecodes to jump or move flags, add note flags (never sent to the console), set each cue's Scene, and pinch to zoom. sACN is a listen-only monitor: sources (name, IP, matching device), the universes they send and announce, a universe list, live 512-channel levels, and a network adapter picker. See **[[Program and Show]]**.
 
 ## Show → Status
 Pings every device about every 30 seconds and shows which ones answer.
